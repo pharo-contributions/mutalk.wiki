@@ -8,21 +8,21 @@ A _**MTMatrix**_ represents the results of some mutations against some tests. A 
 
 There are 4 ways to create a _**MTMatrix**_ depending on the situation:
 * using a class:
-```smalltalk
-matrix := MTMatrix forAClass: MTAuxiliarClassForMatrix
-```
+    * ```smalltalk
+      matrix := MTMatrix forAClass: MTAuxiliarClassForMatrix
+      ```
 * using collections of classes and tests:
-```smalltalk
-matrix := MTMatrix forClasses: { UUID } andTests: { UUIDTest. UUIDPrimitivesTest }
-```
+    * ```smalltalk
+      matrix := MTMatrix forClasses: { UUID } andTests: { UUIDTest. UUIDPrimitivesTest }
+      ```
 * using a package (when the test package simply has the suffixe "-Tests":
-```smalltalk
-matrix := MTMatrix forAPackage: 'Athens-Core'
-```
+    * ```smalltalk
+      matrix := MTMatrix forAPackage: 'Athens-Core'
+      ```
 * using a package and a test package:
-```smalltalk
-matrix := MTMatrix forAPackage: 'Network-UUID' andTestPackage: 'Network-Tests'
-```
+    * ```smalltalk
+      matrix := MTMatrix forAPackage: 'Network-UUID' andTestPackage: 'Network-Tests'
+      ```
 
 ## Features
 
@@ -36,23 +36,23 @@ These are the information you can get:
 
 ### Trivial mutants
 Mutants killed by every tests:
-```smalltalk
-matrix trivialMutants inspect
-```
+* ```smalltalk
+  matrix trivialMutants inspect
+  ```
 ### Equivalent mutants
 Mutants that are killed by the exact same tests.  
 `equivalentMutants` returns all sets of mutants mutually equivalent:
-```smalltalk
-matrix equivalentMutants inspect
-```
+* ```smalltalk
+  matrix equivalentMutants inspect
+  ```
 ### Included mutants
 For a given mutant, all mutants that are killed by the same tests as the given mutant or part of those tests, and no others.  
 `includedMutants` returns a dictionary of all mutants and their included mutants:
-```smalltalk
-matrix includedMutants inspect
-```
+* ```smalltalk
+  matrix includedMutants inspect
+  ```
 ### Visualisation 
 A matrix of mutants and tests like the one above:
-```smalltalk
-matrix generateMatrix
-```
+* ```smalltalk
+  matrix generateMatrix
+  ```
