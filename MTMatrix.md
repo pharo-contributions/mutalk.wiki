@@ -28,9 +28,9 @@ There are 4 ways to create a _**MTMatrix**_ depending on the situation:
 
 Now that you have your matrix, you can get several information about the mutations of your subject with it.  
 But before that you need to build it with:
-```smalltalk
-matrix build
-```
+* ```smalltalk
+  matrix build
+  ```
 
 These are the information you can get:
 
