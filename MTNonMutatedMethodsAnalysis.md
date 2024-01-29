@@ -1,5 +1,3 @@
-# MTNonMutatedMethodsAnalysis
-
 The _**MTNonMutatedMethodsAnalysis**_ aims to find the methods that MuTalk couldn't mutate. That is to say the methods on which none of the mutant operators could generate a mutation.
 
 ## How to use
