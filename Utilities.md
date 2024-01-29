@@ -2,4 +2,4 @@ Here are wiki pages for MuTalk Utilities:
 
 * [MTMatrix](https://github.com/pharo-contributions/mutalk/wiki/MTMatrix)
 * [MTMutantOperatorAnalysis](https://github.com/pharo-contributions/mutalk/wiki/MTMutantOperatorAnalysis)
-* [MTNonMutatedMethodsAnalysis](https://github.com/pharo-contributions/mutalk/MTNonMutatedMethodsAnalysis)
+* [MTNonMutatedMethodsAnalysis](https://github.com/pharo-contributions/mutalk/wiki/MTNonMutatedMethodsAnalysis)
