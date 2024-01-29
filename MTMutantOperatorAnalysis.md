@@ -1,5 +1,3 @@
-# MTMutantOperatorAnalysis
-
 The _**MTMutantOperatorAnalysis**_ is meant to give information about the number of mutants that the MuTalk's set of mutant operators generates on given classes/packages.
 
 ## How to use
