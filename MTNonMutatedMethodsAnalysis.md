@@ -2,16 +2,17 @@ The _**MTNonMutatedMethodsAnalysis**_ aims to find the methods that MuTalk could
 
 ## How to use
 
-You can use the MTNonMutatedMethodsAnalysis on classes:
-* ```smalltalk
-  analysis := MTNonMutatedMethodsAnalysis forClasses: { UUID }
-  ```
-or on packages:
-* ```smalltalk
-  analysis := MTNonMutatedMethodsAnalysis forPackages: { 'Network-UUID' }
-  ```
+You can use the MTNonMutatedMethodsAnalysis in two ways:
+* on classes:
+   * ```smalltalk
+     analysis := MTNonMutatedMethodsAnalysis forClasses: { UUID }
+     ```
+* on packages:
+  * ```smalltalk
+    analysis := MTNonMutatedMethodsAnalysis forPackages: { 'Network-UUID' }
+    ```
 
 Then to get the non mutated methods you simply use:
 * ```smalltalk
-  analysis findMethodsWithoutMutation
+  analysis findMethodsWithoutMutation inspect
   ```
