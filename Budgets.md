@@ -50,3 +50,8 @@ This budget restricts the duration of the analysis.
 * If the analysis takes too much time during the phases before the results generation (initial test run, coverage analysis or mutant generation), and the duration finishes during these phases, they will still continue. However when the mutant evaluation will start, it will end instantly and there will be no mutant evaluated. This budget restricts the duration of the whole analysis but can only stop it during the results generation.
   * This is also true if the given duration is 0 or negative.
 * If the analysis takes less time than the given duration, it will end normally.
+
+If you want your analysis to run for 2 minutes:
+```smalltalk
+analysis budget: ( MTTimeBudget for: 2 minutes ).
+```
