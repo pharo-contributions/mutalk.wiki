@@ -2,8 +2,10 @@ Welcome to the mutalk wiki!
 
 [Getting started](https://github.com/pharo-contributions/mutalk/wiki/Getting-started)
 
+[Test selection strategies](https://github.com/pharo-contributions/mutalk/wiki/Test-selection-strategies)
+
 [Budgets](https://github.com/pharo-contributions/mutalk/wiki/Budgets)
 
-[Test filters](https://github.com/pharo-contributions/mutalk/wiki/Test-Filters)
+[Test filters](https://github.com/pharo-contributions/mutalk/wiki/Test-filters)
 
 [Utilities](https://github.com/pharo-contributions/mutalk/wiki/Utilities)
