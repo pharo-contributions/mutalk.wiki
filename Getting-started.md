@@ -40,4 +40,4 @@ analysis run.
 analysis generalResult inspect
 ```
 \
-To see how to configure the analysis, go check the other pages of this wiki.
+To see how to configure the analysis, go check the other pages of this [wiki](https://github.com/pharo-contributions/mutalk/wiki).
