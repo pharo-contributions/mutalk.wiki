@@ -30,8 +30,9 @@ or
 ```smalltalk
 analysis testPackages: { MyTestPackage1 . MyTestPackage2 }.
 ```
-\
-\
+
+### Run and results
+
 And that's the minimum configuration you need to do. All the other parametrizable options are already set with the default values.
 You can now run the analysis and inspect the results:
 ```smalltalk
