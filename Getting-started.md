@@ -39,3 +39,5 @@ You can now run the analysis and inspect the results:
 analysis run.
 analysis generalResult inspect
 ```
+\
+To see how to configure the analysis, go check the other pages of this wiki.
