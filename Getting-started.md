@@ -1,6 +1,6 @@
 The main entry point for MuTalk is the mutation testing analysis class `MTAnalysis`. This is the object that you will most of the time interact with in order to perform mutation testing on your project.
 
-# The analysis
+## The analysis
 
 To apply mutation testing on your code, you first need to configure the analysis.
 So let's create it:
