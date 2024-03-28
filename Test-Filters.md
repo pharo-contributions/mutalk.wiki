@@ -2,8 +2,8 @@ Test filters are pretty self-explanatory: they filter the tests of the analysis.
 
 * [MTFreeTestFilter](#mtfreetestfilter)
 * [MTBlockTestFilter](#mtblocktestfilter)
-* [MTPragmaRejectionTestFilter](#mtpragmarejectiontestfilter)
 * [MTPragmaSelectionTestFilter](#mtpragmaselectiontestfilter)
+* [MTPragmaRejectionTestFilter](#mtpragmarejectiontestfilter)
 * [MTRedTestFilter](#mtredtestfilter)
 * [MTTimeTestFilter](#mttimetestfilter)
 
@@ -20,4 +20,36 @@ This filter uses a block as its condition. Every test that respects the block co
 For example if you want to use only the tests whose names end with "filter":
 ```smalltalk
 analysis testFilter: (MTBlockTestFilter for: [ :testCase | testCase selector endsWith: 'filter' ]).
+```
+
+## MTPragmaSelectionTestFilter
+
+This filter lets pass the tests that contain a given pragma and block all other tests.
+To let the tests with <testPragma> pass:
+```smalltalk
+analysis testFilter: (MTPragmaSelectionTestFilter for: #testPragma)
+```
+
+## MTPragmaRejectionTestFilter
+
+On the contrary this filter lets only the tests that don't contain the given pragma pass, and blocks those with this pragma.
+To block the tests with <testPragma>:
+```smalltalk
+analysis testFilter: (MTPragmaRejectionTestFilter for: #testPragma)
+```
+
+## MTRedTestFilter
+
+This filter rejects the tests that are initially red. That is to say, during the initial test run, if there are tests that fail even without any mutation installed, the filter will remove them.
+To apply this filter:
+```smalltalk
+analysis testFilter: MTRedTestFilter new
+```
+
+## MTTimeTestFilter
+
+This filter selects the tests that take less than the given duration to run. During the initial test run the time taken by each test is saved, so the filter uses those times to select which one it keeps or removes.
+To keep the tests that only take less than 2 seconds to run:
+```smalltalk
+analysis testFilter: (MTTimeTestFilter for: 2 seconds)
 ```
