@@ -10,4 +10,6 @@ Welcome to the mutalk wiki!
 
 [Test filters](https://github.com/pharo-contributions/mutalk/wiki/Test-filters)
 
+[Loggers](https://github.com/pharo-contributions/mutalk/wiki/Loggers)
+
 [Utilities](https://github.com/pharo-contributions/mutalk/wiki/Utilities)
