@@ -32,7 +32,7 @@ analysis budget: ( MTFixedNumberOfMutantsBudget for: 100 ).
 ## MTPercentageOfMutantsBudget
 
 This budget works similarly than the previous one, but instead uses a percentage of the total amount of mutants. If there are 200 mutants and you give 50%, only 100 will be evaluated.
-* You have to give a percentage rather than a number between 0 and 1, 20 instead of 0.2 for example.
+* You have to give a percentage rather than a number between 0 and 1. For 20%, give 20 instead of 0.2 for example.
 * Giving a percentage greater than 100 comes down to applying a free budget.
 * Giving 0 or a negative percentage will result in 0 mutant evaluated.
 * If given a percentage that results in a non exact number of mutants, for instance 50% of 65 mutants -> 32.5 mutants, the analysis will evaluate in total the next round number of mutants, here it would be 33 mutants.
