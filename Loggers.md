@@ -5,7 +5,7 @@ Loggers are objects that give feedback on the state of the analysis. They print 
 
 ## MTNullLogger
 
-This logger is an empty one, it doesn't log anything.
+This logger is an empty one, it doesn't log anything.  
 To use it:
 ```smalltalk
 analysis logger: MTNullLogger new
@@ -13,7 +13,7 @@ analysis logger: MTNullLogger new
 
 ## MTFileLogger
 
-This logger fills a file with its logging information. You just need to give it a name for the file, and it will create it and fills it.
+This logger fills a file with its logging information. You just need to give it a name for the file, and it will create it and fills it.  
 To log into a file named "log.txt":
 ```smalltalk
 analysis logger: (MTFileLogger toFileNamed: 'log.txt')
@@ -21,7 +21,7 @@ analysis logger: (MTFileLogger toFileNamed: 'log.txt')
 
 ## MTTranscriptLogger
 
-This logger does the same as the one above, but fills the transcript of Pharo instead.
+This logger does the same as the one above, but fills the transcript of Pharo instead.  
 To use this logger:
 ```smalltalk
 analysis logger: MTTranscriptLogger new
