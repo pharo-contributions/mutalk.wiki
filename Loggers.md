@@ -20,3 +20,9 @@ analysis logger: (MTFileLogger toFileNamed: 'log.txt')
 ```
 
 ## MTTranscriptLogger
+
+This logger does the same as the one above, but fills the transcript of Pharo instead.
+To use this logger:
+```smalltalk
+analysis logger: MTTranscriptLogger new
+```
