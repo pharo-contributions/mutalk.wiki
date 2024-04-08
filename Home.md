@@ -12,4 +12,6 @@ Welcome to the mutalk wiki!
 
 [Loggers](https://github.com/pharo-contributions/mutalk/wiki/Loggers)
 
+[Stop on first test failing](https://github.com/pharo-contributions/mutalk/wiki/Stop-on-first-test-failing)
+
 [Utilities](https://github.com/pharo-contributions/mutalk/wiki/Utilities)
