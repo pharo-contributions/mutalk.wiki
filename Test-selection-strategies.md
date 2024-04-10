@@ -1,4 +1,5 @@
-Test selection strategies are ways to select the tests to be run during the evaluation of a mutant. There are 2 strategies:
+Test selection strategies are ways to select the tests to be run during the evaluation of a mutant.  
+There are 2 strategies:
 
 * [MTAllTestsMethodsRunningTestSelectionStrategy](#mtalltestsmethodsrunnningtestselectionstrategy)
 * [MTSelectingFromCoverageTestSelectionStrategy](#mtselectingfromcoveragetestselectionstrategy)
