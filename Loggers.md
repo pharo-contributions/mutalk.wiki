@@ -1,4 +1,5 @@
-Loggers are objects that give feedback on the state of the analysis. They print a message for each step of the analysis, and are especially useful when an error occurs. There are 3 loggers for the moment:
+Loggers are objects that give feedback on the state of the analysis. They print a message for each step of the analysis, and are especially useful when an error occurs.  
+There are 3 loggers for the moment:
 * [MTNullLogger](#mtnulllogger)
 * [MTFileLogger](#mtfilelogger)
 * [MTTranscriptLogger](#mttranscriptlogger)
@@ -21,6 +22,7 @@ analysis logger: (MTFileLogger toFileNamed: 'log.txt')
 
 ## MTTranscriptLogger
 
+_This is the default logger used by the analysis._  
 This logger does the same as the one above, but fills the transcript of Pharo instead.  
 To use this logger:
 ```smalltalk
