@@ -40,48 +40,4 @@ To use it with a mutant collection called "mutantCollection":
 analysis mutantGenerationStrategy: MTManualMutantGenerationStrategy new mutations: mutantCollection
 ```
 
-
-# Mutant selection strategies
-
-Mutant selection strategies, as mentionned above, are used to shuffle the mutant collection from the generation strategy before returning it to the analysis.  
-There are 5 mutant selection strategies:
-* [MTMutantSelectionStrategy](#mtmutantselectionstrategy)
-* [MTRandomMutantSelectionStrategy](#mtrandommutantselectionstrategy)
-* [MTRandomOperatorMutantSelectionStrategy](#mtrandomoperatormutantselectionstrategy)
-* [MTRandomClassMutantSelectionStrategy](#mtrandomclassmutantselectionstrategy)
-* [MTRandomMethodMutantSelectionStrategy](#mtrandommethodmutantselectionstrategy)
-
-## MTMutantSelectionStrategy
-
-_This is the default mutant selection strategy used by ***mutant generation strategies*** when created, but not the default one used by the analysis_  
-This is the basic selection strategy. It doesn't shuffle the mutant collection, just returns it as it is.  
-To use it for your generation strategy:
-```smalltalk
-analysis mutantGenerationStrategy mutantSelectionStrategy: MTMutantSelectionStrategy new
-```
-
-## MTRandomMutantSelectionStrategy
-
-This strategy shuffles completely randomly the mutant collection. This strategy, as well as the others random mutant selection strategies, are especially relevant to use when paired with budgets, because all mutants won't probably be evaluated. So when running the analysis multiple times, the evaluated mutants won't always be the same.  
-To use this selection strategy:
-```smalltalk
-analysis mutantGenerationStrategy mutantSelectionStrategy: MTRandomMutantSelectionStrategy new
-```
-or directly when creating the generation strategy:
-```smalltalk
-analysis mutantGenerationStrategy: MTAllMutantGenerationStrategy withRandomMutantSelection
-```
-
-## MTRandomOperatorMutantSelectionStrategy
-
-This strategy shuffles the mutant selection in two steps:
-- it first randomly selects a mutation operator among the operators of the mutants (it means that if no mutant of the collection comes from the operator "OperatorA", this operator can't be selected)
-- then it selects randomly a mutant among the mutants from this operator  
-To use this selection strategy:
-```smalltalk
-analysis mutantGenerationStrategy mutantSelectionStrategy: MTRandomOperatorMutantSelectionStrategy new
-```
-or directly when creating the generation strategy:
-```smalltalk
-analysis mutantGenerationStrategy: MTAllMutantGenerationStrategy withRandomOperatorMutantSelection
-```
+Check [this page] to know more about the mutant selection strategies.
