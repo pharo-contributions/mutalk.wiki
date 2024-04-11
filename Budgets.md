@@ -45,6 +45,7 @@ analysis budget: ( MTPercentageOfMutantsBudget for: 25 ).
 
 ## MTTimeBudget
 
+_This is the default budget used by the analysis._  
 This budget restricts the duration of the analysis.
 * If the given duration finishes during the evaluation of a mutant, the analysis won't stop mid-evaluation but will continue until it is finished, then the analysis will stop. This in particular ensures that the mutation is correctly uninstalled before ending the analysis.
 * If the analysis takes too much time during the phases before the results generation (initial test run, coverage analysis or mutant generation), and the duration finishes during these phases, they will still continue. However when the mutant evaluation will start, it will end instantly and there will be no mutant evaluated. This budget restricts the duration of the whole analysis but can only stop it during the results generation.
