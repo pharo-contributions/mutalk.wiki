@@ -1,5 +1,3 @@
-# Mutant generation strategies
-
 Mutant generation strategies are objects that describe a way to generate mutants for the analysis. They also rely on a mutant selection strategy to shuffle the mutant collection before returning it.  
 There are 4 types of strategies:
 * [MTAllMutantGenerationStrategy](#mtallmutantgenerationstrategy)
