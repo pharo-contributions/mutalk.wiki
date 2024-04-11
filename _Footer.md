@@ -1,0 +1,1 @@
+To know more on how to configure the analysis, go check the other pages of this [wiki](https://github.com/pharo-contributions/mutalk/wiki).
