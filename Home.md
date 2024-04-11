@@ -6,6 +6,10 @@ Welcome to the mutalk wiki!
 
 [Test selection strategies](https://github.com/pharo-contributions/mutalk/wiki/Test-selection-strategies)
 
+[Mutant generation strategies](https://github.com/pharo-contributions/mutalk/wiki/Mutant-generation-strategies)
+
+[Mutant selection strategies](https://github.com/pharo-contributions/mutalk/wiki/Mutant-selection-strategies)
+
 [Budgets](https://github.com/pharo-contributions/mutalk/wiki/Budgets)
 
 [Test filters](https://github.com/pharo-contributions/mutalk/wiki/Test-filters)
