@@ -38,4 +38,4 @@ To use it with a mutant collection called "mutantCollection":
 analysis mutantGenerationStrategy: MTManualMutantGenerationStrategy new mutations: mutantCollection
 ```
 
-Check [this page] to know more about the mutant selection strategies.
+Check [this page](https://github.com/pharo-contributions/mutalk/wiki/Mutant-selection-strategies) to know more about the mutant selection strategies.
