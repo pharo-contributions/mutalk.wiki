@@ -1,4 +1,4 @@
-Mutant selection strategies, as mentionned [here](), are used to shuffle the mutant collection from the generation strategy before returning it to the analysis.  
+Mutant selection strategies, as mentionned [here](https://github.com/pharo-contributions/mutalk/wiki/Mutant-generation-strategies), are used to shuffle the mutant collection from the generation strategy before returning it to the analysis.  
 There are 5 mutant selection strategies:
 * [MTMutantSelectionStrategy](#mtmutantselectionstrategy)
 * [MTRandomMutantSelectionStrategy](#mtrandommutantselectionstrategy)
