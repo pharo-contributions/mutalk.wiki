@@ -31,13 +31,23 @@ or
 analysis testPackages: { MyTestPackage1 . MyTestPackage2 }.
 ```
 
+### Default values
+
+You could run the analysis now if you wanted, because all the other parameters are set with default values:
+- mutant generation strategy: [MTAllMutantGenerationStrategy](https://github.com/pharo-contributions/mutalk/wiki/Mutant-generation-strategies#mtallmutantgenerationstrategy)
+- mutant selection strategy: [MTRandomOperatorMutantSelectionStrategy](https://github.com/pharo-contributions/mutalk/wiki/Mutant-selection-strategies#mtrandomoperatormutantselectionstrategy)
+- test selection strategy: [MTSelectingFromCoverageTestSelectionStrategy](https://github.com/pharo-contributions/mutalk/wiki/Test-selection-strategies#mtselectingfromcoveragetestselectionstrategy)
+- budget: [MTTimeBudget](https://github.com/pharo-contributions/mutalk/wiki/Budgets#mttimebudget)
+- test filter: [MTCompositeTestFilter](https://github.com/pharo-contributions/mutalk/wiki/Test-filters#mtcompositetestfilter) with [MTRedTestFilter
+](https://github.com/pharo-contributions/mutalk/wiki/Test-filters#mtredtestfilter) and [MTTimeTestFilter](https://github.com/pharo-contributions/mutalk/wiki/Test-filters#mttimetestfilter) set to not take into account the top 10% most long to run tests
+- logger: [MTTranscriptLogger](https://github.com/pharo-contributions/mutalk/wiki/Loggers#mttranscriptlogger)
+
 ### Run and results
 
-And that's the minimum configuration you need to do. All the other parametrizable options are already set with the default values.
 You can now run the analysis and inspect the results:
 ```smalltalk
 analysis run.
 analysis generalResult inspect
 ```
 \
-To see how to configure the analysis, go check the other pages of this [wiki](https://github.com/pharo-contributions/mutalk/wiki).
+To know more on how to configure the analysis, go check the other pages of this [wiki](https://github.com/pharo-contributions/mutalk/wiki).
