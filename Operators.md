@@ -1,5 +1,5 @@
-Operators are objects that describe a type of mutation. They're like a guide on how to perform the mutation they correspond to.  
-Here is an array summarising all operators:
+Operators are objects that describe a type of mutation. They're like a guideline on how to perform the mutation they correspond to.  
+There are a lot of operators, so we won't describe them in detail, but here is an array summarising all operators:
 
 | Category | Operators |
 | -- | -- |
@@ -10,3 +10,5 @@ Here is an array summarising all operators:
 | Conditional boolean operation | Replace `ifTrue:` receiver with `true`/`false` \| Replace `ifFalse:` receiver with `true`/`false` \| Replace `ifTrue:ifFalse:` receiver with `true`/`false` \| Replace `ifFalse:ifTrue:` receiver with `true`/`false` \| Replace `whileTrue:` receiver with `true`/`false` \| Replace `whileFalse:` receiver with `true`/`false` \| Replace `ifTrue:`/`ifFalse:` with `ifFalse:`/`ifTrue:` \| Replace `whileTrue:`/`whileFalse:` with `whileFalse:`/`whileTrue:` |
 | Relational operation | Replace `=`/`~=` with `~=`/`=` \| Replace `(a == b)` with `(a == b) not` \| Replace `<`/`>` with `>`/`<` \| Replace `>=` with `=`/`>` \| Replace `<=` with `=`/`<`/`>`/`true` \| Replace `max:`/`min:` with `min:`/`max:` |
 | Collection operation | Replace `isEmpty` with `notEmpty` \| Replace block argument for `sortBlock:` with always true block \| Replace block argument for `reject:` with always true/always false block \| Replace block argument for `select:` with always true/always false block \| Replace `select:`/`reject:` with `reject:`/`select:` \| Remove `at:ifAbsent:` \| Remove block argument for `do:` \| Replace first block argument for `detect:ifNone:` with always true/always false block \| Replace second block argument for `detect:ifNone:` with empty block |
+| Message sender | Replace first/second/third argument of message send with `nil` \| Replace message send with `yourself` |
+| Other | Replace assignment value with `nil` \| Replace class reference by references to its subclasses |
