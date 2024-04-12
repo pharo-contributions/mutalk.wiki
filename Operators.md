@@ -1,4 +1,8 @@
-Operators are objects that describe a type of mutation. They're like a guideline on how to perform the mutation they correspond to.  
+Operators are objects that describe a type of mutation. They're like a guideline on how to perform the mutation they correspond to.
+There are two ways to tell the analysis which operators you want to use:
+* `MTAbstractMutantOperator contents` that returns all operators minus a few ones that are implemented a bit differently that the others
+* `MTAbstractMutantOperator contentsAll` that returns the whole set of operators and that is used by default for analysis  
+
 There are a lot of operators, so we won't describe them in detail, but here is an array summarising all operators:
 
 | Category | Operators |
