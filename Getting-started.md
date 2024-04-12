@@ -41,6 +41,7 @@ You could run the analysis now if you wanted, because all the other parameters a
 - test filter: [MTCompositeTestFilter](https://github.com/pharo-contributions/mutalk/wiki/Test-filters#mtcompositetestfilter) with [MTRedTestFilter
 ](https://github.com/pharo-contributions/mutalk/wiki/Test-filters#mtredtestfilter) and [MTTimeTestFilter](https://github.com/pharo-contributions/mutalk/wiki/Test-filters#mttimetestfilter) set to not take into account the top 10% most long to run tests
 - logger: [MTTranscriptLogger](https://github.com/pharo-contributions/mutalk/wiki/Loggers#mttranscriptlogger)
+- operators: all of them
 
 ### Run and results
 
