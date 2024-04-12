@@ -10,6 +10,8 @@ Welcome to the mutalk wiki!
 
 [Mutant selection strategies](https://github.com/pharo-contributions/mutalk/wiki/Mutant-selection-strategies)
 
+[Operators](https://github.com/pharo-contributions/mutalk/wiki/Operators)
+
 [Budgets](https://github.com/pharo-contributions/mutalk/wiki/Budgets)
 
 [Test filters](https://github.com/pharo-contributions/mutalk/wiki/Test-filters)
