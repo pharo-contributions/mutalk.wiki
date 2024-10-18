@@ -1,11 +1,25 @@
 Budgets are objects that apply a limitation on your analysis, either a duration limit or a number of mutants limit.  
 There are currently 4 budgets in MuTalk : 
 
+* [MTTimeBudget](#mttimebudget)
 * [MTFreeBudget](#mtfreebudget)
 * [MTFixedNumberOfMutantsBudget](#mtfixednumberofmutantsbudget)
 * [MTPercentageOfMutantsBudget](#mtpercentageofmutantsbudget)
-* [MTTimeBudget](#mttimebudget)
 
+
+## MTTimeBudget
+
+_This is the default budget used by the analysis._  
+This budget restricts the duration of the analysis.
+* If the given duration finishes during the evaluation of a mutant, the analysis won't stop mid-evaluation but will continue until it is finished, then the analysis will stop. This in particular ensures that the mutation is correctly uninstalled before ending the analysis.
+* If the analysis takes too much time during the phases before the results generation (initial test run, coverage analysis or mutant generation), and the duration finishes during these phases, they will still continue. However when the mutant evaluation will start, it will end instantly and there will be no mutant evaluated. This budget restricts the duration of the whole analysis but can only stop it during the results generation.
+  * This is also true if the given duration is 0 or negative.
+* If the analysis takes less time than the given duration, it will end normally.
+
+If you want your analysis to run for 2 minutes:
+```smalltalk
+analysis budget: ( MTTimeBudget for: 2 minutes ).
+```
 
 ## MTFreeBudget
 
@@ -40,19 +54,4 @@ This budget works similarly than the previous one, but instead uses a percentage
 If you want to evaluated only 25 percent of mutants for example:
 ```smalltalk
 analysis budget: ( MTPercentageOfMutantsBudget for: 25 ).
-```
-
-
-## MTTimeBudget
-
-_This is the default budget used by the analysis._  
-This budget restricts the duration of the analysis.
-* If the given duration finishes during the evaluation of a mutant, the analysis won't stop mid-evaluation but will continue until it is finished, then the analysis will stop. This in particular ensures that the mutation is correctly uninstalled before ending the analysis.
-* If the analysis takes too much time during the phases before the results generation (initial test run, coverage analysis or mutant generation), and the duration finishes during these phases, they will still continue. However when the mutant evaluation will start, it will end instantly and there will be no mutant evaluated. This budget restricts the duration of the whole analysis but can only stop it during the results generation.
-  * This is also true if the given duration is 0 or negative.
-* If the analysis takes less time than the given duration, it will end normally.
-
-If you want your analysis to run for 2 minutes:
-```smalltalk
-analysis budget: ( MTTimeBudget for: 2 minutes ).
 ```
