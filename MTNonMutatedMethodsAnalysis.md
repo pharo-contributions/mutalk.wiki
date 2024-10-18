@@ -14,5 +14,5 @@ You can use the MTNonMutatedMethodsAnalysis in two ways:
 
 Then to get the non mutated methods you simply use:
 * ```smalltalk
-  analysis findMethodsWithoutMutation inspect
+  analysis methodsWithoutMutation inspect
   ```
