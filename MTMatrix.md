@@ -44,18 +44,18 @@ These are the information you can get:
 
 ### Trivial mutants
 Mutants killed by every tests:
-* ```smalltalk
-  matrix trivialMutants inspect
-  ```
+```smalltalk
+matrix trivialMutants inspect
+```
 ### Equivalent mutants
 Mutants that are killed by the exact same tests.  
 `equivalentMutants` returns all sets of mutants mutually equivalent:
-* ```smalltalk
-  matrix equivalentMutants inspect
-  ```
+```smalltalk
+matrix equivalentMutants inspect
+```
 ### Included mutants
 For a given mutant, all mutants that are killed by the same tests as the given mutant or part of those tests, and no others.  
 `includedMutants` returns a dictionary of all mutants and their included mutants:
-* ```smalltalk
-  matrix includedMutants inspect
-  ```
+```smalltalk
+matrix includedMutants inspect
+```
