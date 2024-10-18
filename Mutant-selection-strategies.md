@@ -46,7 +46,7 @@ analysis mutantGenerationStrategy: MTAllMutantGenerationStrategy withRandomMutan
 
 ## MTRandomClassMutantSelectionStrategy
 
-Like the previous strategy this one works exactly the same, but with classes rather than operators.  
+Like the [random operator mutant selection strategy](#mtrandomoperatormutantselectionstrategy) this one works exactly the same, but with classes rather than operators.  
 To use this selection strategy:
 ```smalltalk
 analysis mutantGenerationStrategy mutantSelectionStrategy: MTRandomClassMutantSelectionStrategy new
