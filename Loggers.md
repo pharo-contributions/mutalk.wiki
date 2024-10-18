@@ -3,6 +3,7 @@ There are 3 loggers for the moment:
 * [MTNullLogger](#mtnulllogger)
 * [MTFileLogger](#mtfilelogger)
 * [MTTranscriptLogger](#mttranscriptlogger)
+* [MTProgressBarLogger](#mtprogressbarlogger)
 
 ## MTNullLogger
 
@@ -22,9 +23,17 @@ analysis logger: (MTFileLogger toFileNamed: 'log.txt')
 
 ## MTTranscriptLogger
 
-_This is the default logger used by the analysis._  
 This logger does the same as the one above, but fills the transcript of Pharo instead.  
 To use this logger:
 ```smalltalk
 analysis logger: MTTranscriptLogger new
+```
+
+## MTProgressBarLogger
+
+_This is the default logger used by the analysis._  
+This logger uses a progress bar to display in real time what the analysis is doing.
+To use this logger:
+```smalltalk
+analysis logger: MTProgressBarLogger new
 ```
