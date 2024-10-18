@@ -15,11 +15,11 @@ There are 4 ways to create a _**MTMatrix**_ depending on the situation:
       ```
 * using a collection of packages (when the test packages simply have the suffixe "-Tests"):
     * ```smalltalk
-      matrix := MTMatrix forAPackage: { Athens-Core }
+      matrix := MTMatrix forAPackage: { 'Athens-Core' }
       ```
 * using collections of packages and test packages:
     * ```smalltalk
-      matrix := MTMatrix forAPackage: { Network-UUID } andTestPackage: { Network-Tests }
+      matrix := MTMatrix forAPackage: { 'Network-UUID' } andTestPackage: { 'Network-Tests' }
       ```
 
 ## Features
