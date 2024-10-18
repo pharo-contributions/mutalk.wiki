@@ -11,7 +11,7 @@ Test filters are pretty self-explanatory: they filter the tests of the analysis.
 
 ## MTCompositeTestFilter
 
-_This is the default test filter used by the analysis._  
+_This is the default test filter used by the analysis, used with a [red test filter](#mtredtestfilter) and a [time test filter](#mttimetestfilter)._  
 This test filter works as a combination of multiple test filters. It has a collection of test filters as an attribute, and the test collection passes through each filter. A test is blocked by the composite if any of its filters blocks the test, and it passes through the composite if it passes through all its filters.  
 To use the composite with, for example, a red test filter and a 2 seconds time test filter:
 ```smalltalk
