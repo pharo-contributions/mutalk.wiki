@@ -1,12 +1,22 @@
 Test filters are pretty self-explanatory: they filter the tests of the analysis. There are currently 7 types of test filters:
 
+* [MTCompositeTestFilter](#mtcompositetestfilter)
 * [MTFreeTestFilter](#mtfreetestfilter)
 * [MTBlockTestFilter](#mtblocktestfilter)
 * [MTPragmaSelectionTestFilter](#mtpragmaselectiontestfilter)
 * [MTPragmaRejectionTestFilter](#mtpragmarejectiontestfilter)
 * [MTRedTestFilter](#mtredtestfilter)
 * [MTTimeTestFilter](#mttimetestfilter)
-* [MTCompositeTestFilter](#mtcompositetestfilter)
+
+
+## MTCompositeTestFilter
+
+_This is the default test filter used by the analysis._  
+This test filter works as a combination of multiple test filters. It has a collection of test filters as an attribute, and the test collection passes through each filter. A test is blocked by the composite if any of its filters blocks the test, and it passes through the composite if it passes through all its filters.  
+To use the composite with, for example, a red test filter and a 2 seconds time test filter:
+```smalltalk
+analysis testFilter: (MTCompositeTestFilter for: { MTRedTestFilter . (MTTimeTestFilter for: 2 seconds) })
+```
 
 ## MTFreeTestFilter
 
@@ -53,13 +63,4 @@ This filter selects the tests that take less than the given duration to run. Dur
 To keep the tests that only take less than 2 seconds to run:
 ```smalltalk
 analysis testFilter: (MTTimeTestFilter for: 2 seconds)
-```
-
-## MTCompositeTestFilter
-
-_This is the default test filter used by the analysis._  
-This test filter works as a combination of multiple test filters. It has a collection of test filters as an attribute, and the test collection passes through each filter. A test is blocked by the composite if any of its filters blocks the test, and it passes through the composite if it passes through all its filters.  
-To use the composite with, for example, a red test filter and a 2 seconds time test filter:
-```smalltalk
-analysis testFilter: (MTCompositeTestFilter for: { MTRedTestFilter . (MTTimeTestFilter for: 2 seconds) })
 ```
