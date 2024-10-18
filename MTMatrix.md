@@ -1,5 +1,5 @@
 A _**MTMatrix**_ represents the results of some mutations against some tests. A blue box means the test fails for the mutation.  
-![image](https://github.com/pharo-contributions/mutalk/assets/124769707/f23e650a-1abe-4b06-9604-41e5bc5e7b2f)
+![image](https://github.com/user-attachments/assets/e4aacaa2-4a59-4d32-b3bd-20c91afd269e)
 
 
 ## How to use
@@ -7,7 +7,7 @@ A _**MTMatrix**_ represents the results of some mutations against some tests. A 
 There are 4 ways to create a _**MTMatrix**_ depending on the situation:
 * using a collection of classes (when the test classes simply have the suffixe "Test"):
     * ```smalltalk
-      matrix := MTMatrix forClasses: { UUID. UUIDGenerator }
+      matrix := MTMatrix forClasses: { MTAuxiliarClassForMatrix }
       ```
 * using collections of classes and tests:
     * ```smalltalk
