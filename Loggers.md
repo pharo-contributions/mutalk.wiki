@@ -1,9 +1,20 @@
 Loggers are objects that give feedback on the state of the analysis. They print a message for each step of the analysis, and are especially useful when an error occurs.  
 There are 3 loggers for the moment:
+
+* [MTProgressBarLogger](#mtprogressbarlogger)
 * [MTNullLogger](#mtnulllogger)
 * [MTFileLogger](#mtfilelogger)
 * [MTTranscriptLogger](#mttranscriptlogger)
-* [MTProgressBarLogger](#mtprogressbarlogger)
+
+
+## MTProgressBarLogger
+
+_This is the default logger used by the analysis._  
+This logger uses a progress bar to display in real time what the analysis is doing.
+To use this logger:
+```smalltalk
+analysis logger: MTProgressBarLogger new
+```
 
 ## MTNullLogger
 
@@ -27,13 +38,4 @@ This logger does the same as the one above, but fills the transcript of Pharo in
 To use this logger:
 ```smalltalk
 analysis logger: MTTranscriptLogger new
-```
-
-## MTProgressBarLogger
-
-_This is the default logger used by the analysis._  
-This logger uses a progress bar to display in real time what the analysis is doing.
-To use this logger:
-```smalltalk
-analysis logger: MTProgressBarLogger new
 ```
