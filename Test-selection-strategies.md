@@ -1,16 +1,8 @@
 Test selection strategies are ways to select the tests to be run during the evaluation of a mutant.  
 There are 2 strategies:
 
-* [MTAllTestsMethodsRunningTestSelectionStrategy](#mtalltestsmethodsrunnningtestselectionstrategy)
 * [MTSelectingFromCoverageTestSelectionStrategy](#mtselectingfromcoveragetestselectionstrategy)
-
-## MTAllTestsMethodsRunningTestSelectionStrategy
-
-This strategy selects all the tests from the analysis. It means that all the tests provided will be run for each mutant.  
-To use this strategy:
-```smalltalk
-analysis testSelectionStrategy: MTAllTestsMethodsRunningTestSelectionStrategy new
-```
+* [MTAllTestsMethodsRunningTestSelectionStrategy](#mtalltestsmethodsrunnningtestselectionstrategy)
 
 ## MTSelectingFromCoverageTestSelectionStrategy
 
@@ -19,4 +11,12 @@ This strategy selects only the tests that cover the mutant to be evaluated. Doin
 To use this strategy:
 ```smalltalk
 analysis testSelectionStrategy: MTSelectingFromCoverageTestSelectionStrategy new
+```
+
+## MTAllTestsMethodsRunningTestSelectionStrategy
+
+This strategy selects all the tests from the analysis. It means that all the tests provided will be run for each mutant.  
+To use this strategy:
+```smalltalk
+analysis testSelectionStrategy: MTAllTestsMethodsRunningTestSelectionStrategy new
 ```
