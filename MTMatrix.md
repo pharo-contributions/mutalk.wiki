@@ -11,7 +11,7 @@ There are 4 ways to create a _**MTMatrix**_ depending on the situation:
       ```
 * using collections of classes and tests:
     * ```smalltalk
-      matrix := MTMatrix forClasses: { UUID. UUIDGenerator } andTests: { UUIDTest. UUIDGeneratorTest }
+      matrix := MTMatrix forClasses: { UUID } andTests: { UUIDTest. UUIDPrimitivesTest }
       ```
 * using a collection of packages (when the test packages simply have the suffixe "-Tests"):
     * ```smalltalk
