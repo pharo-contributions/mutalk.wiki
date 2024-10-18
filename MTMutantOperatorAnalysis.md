@@ -14,9 +14,9 @@ The MTMutantOperatorAnalysis can be used in two ways:
 
 Then you can ask for the collection of operators that produce more than a number of mutants:
 * ```smalltalk
-  (analysis operatorsProducingOverXMutants: 5) inspect
+  (analysis operatorsProducingAtLeast:: 5) inspect
   ```
 or less:
 * ```smalltalk
-  (analysis operatorsProducingUnderXMutants: 5) inspect
+  (analysis operatorsProducingAtMost:: 5) inspect
   ```
