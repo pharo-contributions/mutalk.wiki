@@ -5,21 +5,21 @@ A _**MTMatrix**_ represents the results of some mutations against some tests. A 
 ## How to use
 
 There are 4 ways to create a _**MTMatrix**_ depending on the situation:
-* using a class:
+* using a collection of classes (when the test classes simply have the suffixe "Test"):
     * ```smalltalk
-      matrix := MTMatrix forAClass: MTAuxiliarClassForMatrix
+      matrix := MTMatrix forClasses: { UUID. UUIDGenerator }
       ```
 * using collections of classes and tests:
     * ```smalltalk
-      matrix := MTMatrix forClasses: { UUID } andTests: { UUIDTest. UUIDPrimitivesTest }
+      matrix := MTMatrix forClasses: { UUID. UUIDGenerator } andTests: { UUIDTest. UUIDGeneratorTest }
       ```
-* using a package (when the test package simply has the suffixe "-Tests":
+* using a collection of packages (when the test packages simply have the suffixe "-Tests"):
     * ```smalltalk
-      matrix := MTMatrix forAPackage: 'Athens-Core'
+      matrix := MTMatrix forAPackage: { Athens-Core }
       ```
-* using a package and a test package:
+* using collections of packages and test packages:
     * ```smalltalk
-      matrix := MTMatrix forAPackage: 'Network-UUID' andTestPackage: 'Network-Tests'
+      matrix := MTMatrix forAPackage: { Network-UUID } andTestPackage: { Network-Tests }
       ```
 
 ## Features
@@ -28,6 +28,11 @@ Now that you have your matrix, you can get several information about the mutatio
 But before that you need to build it with:
 * ```smalltalk
   matrix build
+  ```
+
+### Visualisation of the matrix
+* ```smalltalk
+  matrix generateMatrix
   ```
 
 These are the information you can get:
@@ -48,9 +53,4 @@ For a given mutant, all mutants that are killed by the same tests as the given m
 `includedMutants` returns a dictionary of all mutants and their included mutants:
 * ```smalltalk
   matrix includedMutants inspect
-  ```
-### Visualisation 
-A matrix of mutants and tests like the one above:
-* ```smalltalk
-  matrix generateMatrix
   ```
