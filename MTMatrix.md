@@ -30,10 +30,15 @@ But before that you need to build it with:
   matrix build
   ```
 
-### Visualisation of the matrix
-* ```smalltalk
-  matrix generateMatrix
-  ```
+### Visualisation
+You can generate a matrix like the one above:
+```smalltalk
+matrix generateMatrix
+```
+You can also generate a heat map, where mutants are grouped by operator and tests by classes:
+```smalltalk
+matrix generateHeatmap
+```
 
 These are the information you can get:
 
